@@ -1,0 +1,19 @@
+# Ignorar imágenes comunes
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+*.gif
+
+# Ignorar imágenes científicas
+*.nii
+*.nii.gz
+*.dcm
+
+# Carpeta de resultados (ajusta si usas otro nombre)
+results/
+outputs/
+
+*.pyc

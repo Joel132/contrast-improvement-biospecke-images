@@ -1,0 +1,4 @@
+[console_scripts]
+bslt = contrast_pipeline.cli.summarize:main
+contrast-metrics = contrast_pipeline.cli.metrics:main
+contrast-process = contrast_pipeline.cli.process:main

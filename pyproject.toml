@@ -1,0 +1,35 @@
+[project]
+name = "contrast-improvement"
+version = "0.1.0"
+description = "Herramientas para procesar secuencias de speckle, generar resúmenes y calcular métricas."
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Joel Florentin"}]
+dependencies = [
+  "numpy>=1.24,<2.0",
+  "opencv-python>=4.9,<5.0",
+  "scipy>=1.11,<2.0",
+  "scikit-image>=0.22,<0.23",
+  "pandas>=2.2,<3.0",
+  "matplotlib>=3.8,<4.0",
+  "tqdm>=4.66,<5.0"
+]
+
+[project.optional-dependencies]
+gpu = [
+  "cupy-cuda12x>=12.0 ; platform_system == 'Linux' or platform_system == 'Windows'"
+]
+dev = [
+  "pytest>=8.2",
+  "ruff>=0.5"
+]
+
+[project.scripts]
+contrast-process = "contrast_pipeline.cli.process:main"
+bslt = "contrast_pipeline.cli.summarize:main"
+contrast-metrics = "contrast_pipeline.cli.metrics:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

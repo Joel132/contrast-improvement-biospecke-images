@@ -1,0 +1,16 @@
+numpy<2.0,>=1.24
+opencv-python<5.0,>=4.9
+scipy<2.0,>=1.11
+scikit-image<0.23,>=0.22
+pandas<3.0,>=2.2
+matplotlib<4.0,>=3.8
+tqdm<5.0,>=4.66
+
+[dev]
+pytest>=8.2
+ruff>=0.5
+
+[gpu]
+
+[gpu:platform_system == "Linux" or platform_system == "Windows"]
+cupy-cuda12x>=12.0
